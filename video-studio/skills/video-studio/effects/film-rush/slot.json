@@ -1,0 +1,25 @@
+{
+ "key": "film-rush",
+ "pack": "film-rush",
+ "renderer": "reel_effects",
+ "cutout": "none",
+ "hi": "no",
+ "reel_captions": "keep",
+ "captions_note": "Review the caption band on the rendered slot.",
+ "reel_env": [],
+ "in_a_reel": [
+  "Use a continuous 1.5 to 3 second shot. Check the caption area.",
+  "Use --buyer-files with a folder of JPG, PNG or WebP stills for custom media. The first image supplies the backdrop or tutorial. Galleries use up to 24 images, or sample the shot by default."
+ ],
+ "sounds": {},
+ "steps": [
+  "edit the CLIP settings in build.py",
+  "run build.py",
+  "inspect work/check.jpg and the video in renders before adding"
+ ],
+ "buyer_folder": {
+  "name": "media",
+  "min": 0,
+  "what": "optional stills for this effect"
+ }
+}

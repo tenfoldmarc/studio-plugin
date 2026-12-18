@@ -1,0 +1,19 @@
+{
+ "key": "whip-pan",
+ "pack": "whip-pan",
+ "renderer": "reel_effects",
+ "cutout": "none",
+ "hi": "no",
+ "reel_captions": "keep",
+ "captions_note": "Review the caption band on the rendered slot.",
+ "reel_env": [],
+ "in_a_reel": [
+  "Use a continuous 1.5 to 3 second shot. Check the caption area."
+ ],
+ "sounds": {},
+ "steps": [
+  "edit the CLIP settings in build.py",
+  "run build.py",
+  "inspect work/check.jpg and the video in renders before adding"
+ ]
+}

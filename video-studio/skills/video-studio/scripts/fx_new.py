@@ -186,6 +186,9 @@ def main():
 
     # ---------------------------------------------------------------- 1 + 2: effect files, fonts, sounds, template
     copy_tree(src_dir, slot, a.force, skip=('example', 'slot.json'))
+    if meta.get('renderer') == 'reel_effects':
+        os.makedirs(os.path.join(slot, 'reel_effects'), exist_ok=True)
+        copy_tree(os.path.join(HERE, 'reel_effects'), os.path.join(slot, 'reel_effects'), a.force)
     shutil.copyfile(os.path.join(src_dir, 'slot.json'), os.path.join(slot, 'slot.json'))
     buyer = meta.get('buyer_folder')        # material only the buyer has (their own reel covers, ...): never shipped
     buyer_note = ''

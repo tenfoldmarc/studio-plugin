@@ -36,6 +36,14 @@ below says what each one needs.
    Checklist, the comment keyword for Comment Bubble). No line that fits means no effect, even if it was picked.
    One or two effects in a short reel is plenty.
 
+## Reel effects 01–33
+
+The new picker entries 47–79 follow the running order of the 33-effects Reel. Use the Reel number when someone refers to a moment in that video. Reel 16 is Frame Break (Social Post). The original Frame Break remains picker item 5.
+
+For these slots run `setup.py --fx <key>` before starting. Use the regular footage checks, allowed sections and `fx_new.py` steps below. Follow the generated RUN.txt for rendering. These effects use a local Python compositor and FFmpeg. Running `fx_run.py "<slot>" build.py` produces the final silent video layer, a small HTML player and `work/check.jpg` directly. Inspect that sheet, run `fx_add.py` and check the result inside the reel. Skip the HyperFrames slot commands for these 33. The full reel still uses the normal engine, voice, captions and sound controls.
+
+Edit the CLIP block inside the slot. Replace examples with the buyer's words, use their accent colour and inspect all type against their captions. Blank strings hide individual labels. The two bundled typefaces cover Latin text. For other scripts use supported fonts and check glyph coverage before delivery. Keep the buyer's captions unless the same words appear twice. Review for face overlap, especially on overhead type and moving labels. If a shot fails, choose a different moment. Optional stills belong in the slot's media folder. Use only buyer-approved imagery.
+
 ## A ready effect
 
 An effect slot is a small project of its own: it takes N frames of the reel and hands back the same N frames with
@@ -199,7 +207,7 @@ reel's captions are their own spec, not one of these: restyle an effect's words 
 ## The list
 
 <!-- LIST:START (generated from index.json, do not edit by hand) -->
-46 ready, 0 recipe.
+79 ready, 0 recipe.
 
 | # | Effect | Key | Kind | What it does | The buyer says | Framing | Camera | Wall | Cutout | Tracking | Extra packages |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -249,6 +257,39 @@ reel's captions are their own spec, not one of these: restyle an effect's words 
 | 44 | Chip Row | `chip-row` | ready | As you list things, an outlined pill pops in for each one in a row under your captions. | "pop a pill for each thing I list" | any | any | no need | none | none (screen-fixed, placed from layout.json) | none |
 | 45 | Prompt Box | `prompt-box` | ready | A glass input box appears over your chest and what you say you type into it types itself in, caret and all. | "type my prompt on screen" | any | any | no need | none | none (screen-fixed, placed from layout.json) | none |
 | 46 | Serif Flow | `serif-flow` | ready | The picture cuts to a dark card and your process builds down it: serif italic steps, bold steps, thin lines drawing between them. | "draw the process on a card" | any | any | no need | none | none (screen-fixed, placed from layout.json) | none |
+| 47 | Video Mosaic | `video-mosaic` | ready | Your clip breaks into a grid of moments that rebuilds your face. | Use Video Mosaic on this line | wide or medium or close | still or drifting or moving | none | none | none | opencv-python-headless |
+| 48 | Whip Pan | `whip-pan` | ready | A fast horizontal camera sweep with directional blur. | Use Whip Pan on this line | wide or medium or close | still or drifting or moving | none | none | none | opencv-python-headless |
+| 49 | Frame Dive | `frame-dive` | ready | Push through a moving picture on the wall into the live shot. | Use Frame Dive on this line | wide or medium or close | still or drifting or moving | none | none | none | opencv-python-headless |
+| 50 | Layer Split | `layer-split` | ready | The background, lettering and speaker fan apart in perspective. | Use Layer Split on this line | wide or medium | still or drifting | none | clean | none | opencv-python-headless |
+| 51 | Paper Rip | `paper-rip` | ready | Tear a printed monochrome layer away to reveal live colour. | Use Paper Rip on this line | wide or medium or close | still or drifting or moving | none | none | none | opencv-python-headless |
+| 52 | Depth Captions | `depth-captions` | ready | Put bold words behind the speaker and script in front. | Use Depth Captions on this line | wide or medium | still or drifting | above | clean | none | opencv-python-headless |
+| 53 | Batch Multiply | `batch-multiply` | ready | Multiply one clip into a wall of edits around a centre card. | Use Batch Multiply on this line | wide or medium or close | still or drifting or moving | none | none | none | opencv-python-headless |
+| 54 | Prompt to Edit | `prompt-to-edit` | ready | Type a prompt and watch the shot turn to noir. | Use Prompt to Edit on this line | wide or medium or close | still or drifting or moving | none | none | none | opencv-python-headless |
+| 55 | Side by Side | `side-by-side` | ready | Compare a wide shot with a tight monochrome crop. | Use Side by Side on this line | wide or medium or close | still or drifting or moving | none | none | none | opencv-python-headless |
+| 56 | Red Thread | `red-thread` | ready | Connect three pinned prints with a red thread. | Use Red Thread on this line | wide or medium or close | still or drifting or moving | none | none | none | opencv-python-headless |
+| 57 | Camera Roll | `camera-roll` | ready | Scroll through a contact sheet and open one clip full screen. | Use Camera Roll on this line | wide or medium or close | still or drifting or moving | none | none | none | opencv-python-headless |
+| 58 | Hook Rewrite | `hook-rewrite` | ready | Cross out the first draft and write a stronger hook. | Use Hook Rewrite on this line | wide or medium or close | still or drifting or moving | none | none | none | opencv-python-headless |
+| 59 | Film Rush | `film-rush` | ready | Race through moving strips of perforated film. | Use Film Rush on this line | wide or medium or close | still or drifting or moving | none | none | none | opencv-python-headless |
+| 60 | Channel Surf | `channel-surf` | ready | Surf between CRT screens and push into one channel. | Use Channel Surf on this line | wide or medium or close | still or drifting or moving | none | none | none | opencv-python-headless |
+| 61 | Word Mask | `word-mask` | ready | Reveal the clip through oversized letter shapes. | Use Word Mask on this line | wide or medium or close | still or drifting or moving | none | none | none | opencv-python-headless |
+| 62 | Frame Break (Social Post) | `frame-break-social` | ready | Break out of the frame of a tilted social post. | Use Frame Break (Social Post) on this line | wide or medium | still or drifting | none | clean | none | opencv-python-headless |
+| 63 | Phone Dive | `phone-dive` | ready | Fly through a phone screen into the shot. | Use Phone Dive on this line | wide or medium or close | still or drifting or moving | none | none | none | opencv-python-headless |
+| 64 | Set Change | `set-change` | ready | Replace the room with a night skyline or your own image. | Use Set Change on this line | wide or medium | still or drifting | none | clean | none | opencv-python-headless |
+| 65 | Type Tunnel | `type-tunnel` | ready | Build a moving tunnel of words around the speaker. | Use Type Tunnel on this line | wide or medium | still or drifting | none | clean | none | opencv-python-headless |
+| 66 | Front Page | `front-page` | ready | Zoom into a newspaper front page featuring your video. | Use Front Page on this line | wide or medium or close | still or drifting or moving | none | none | none | opencv-python-headless |
+| 67 | Eye Lock | `eye-lock` | ready | Lock a cinematic punch-in on the eyes with tracking marks. | Use Eye Lock on this line | wide or medium or close | still or drifting | none | none | eye midpoint | opencv-python-headless |
+| 68 | Grade Slider | `grade-slider` | ready | Drag a divider across the shot to reveal the new grade. | Use Grade Slider on this line | wide or medium or close | still or drifting or moving | none | none | none | opencv-python-headless |
+| 69 | Whiteboard | `whiteboard` | ready | Write a lesson on a whiteboard behind the speaker. | Use Whiteboard on this line | wide or medium | still or drifting | above | clean | none | opencv-python-headless |
+| 70 | Liquid Lens | `liquid-lens` | ready | Send a refracting glass ripple through the camera. | Use Liquid Lens on this line | wide or medium or close | still or drifting or moving | none | none | none | opencv-python-headless |
+| 71 | Clip Orbit | `clip-orbit` | ready | Move miniature clips in front of and behind the speaker. | Use Clip Orbit on this line | wide or medium | still or drifting | none | clean | none | opencv-python-headless |
+| 72 | Cloud Sync | `cloud-sync` | ready | Send a stack of clips into a cloud with a completion tick. | Use Cloud Sync on this line | wide or medium or close | still or drifting or moving | none | none | none | opencv-python-headless |
+| 73 | Prompt Pull | `prompt-pull` | ready | Pull one sentence out of a prompt and highlight it. | Use Prompt Pull on this line | wide or medium or close | still or drifting or moving | none | none | none | opencv-python-headless |
+| 74 | Window Light | `window-light` | ready | Sweep warm afternoon light and window shadows across the room. | Use Window Light on this line | wide or medium or close | still or drifting or moving | none | none | none | opencv-python-headless |
+| 75 | Cutout Type | `cutout-type` | ready | Reveal cut-paper lettering and outline the speaker. | Use Cutout Type on this line | wide or medium | still or drifting | above | clean | none | opencv-python-headless |
+| 76 | Particle Build | `particle-build` | ready | Assemble the speaker from a wave of glowing particles. | Use Particle Build on this line | wide or medium | still or drifting | none | clean | none | opencv-python-headless |
+| 77 | Tutorial Split | `tutorial-split` | ready | Show a tutorial or screenshot above the speaker. | Use Tutorial Split on this line | wide or medium or close | still or drifting or moving | none | none | none | opencv-python-headless |
+| 78 | Tracked Label | `tracked-label` | ready | Attach a moving callout to a feature in the shot. | Use Tracked Label on this line | wide or medium or close | still or drifting | none | none | feature point | opencv-python-headless |
+| 79 | Shortcut Keys | `shortcut-keys` | ready | Press two animated shortcut keys to toggle a before and after. | Use Shortcut Keys on this line | wide or medium or close | still or drifting or moving | none | none | none | opencv-python-headless |
 
 ## Per effect: what the buyer has to give you, and what to watch
 
@@ -298,4 +339,37 @@ reel's captions are their own spec, not one of these: restyle an effect's words 
 - **Chip Row** (READY, `effects/chip-row/`: build.py, check.py, effect.md, slot.json, vgfx.py). Needs from the buyer: none (a spoken list of 2 to 4 short things). Any framing. Long items shrink the row to the safe width.
 - **Prompt Box** (READY, `effects/prompt-box/`: build.py, check.py, effect.md, slot.json, vgfx.py). Needs from the buyer: none (a spoken instruction of up to about 60 characters). Any framing. A plain glass field, never a real app's screen.
 - **Serif Flow** (READY, `effects/serif-flow/`: build.py, check.py, effect.md, slot.json, vgfx.py). Needs from the buyer: none (a line that describes 2 to 4 steps). Any framing: the card is full frame, so the face is never covered.
+- **Video Mosaic** (Reel 01, `effects/video-mosaic/`). Use a continuous 1.5 to 3 second shot. Check the caption area. Use --buyer-files with a folder of JPG, PNG or WebP stills for custom media. The first image supplies the backdrop or tutorial. Galleries use up to 24 images, or sample the shot by default.
+- **Whip Pan** (Reel 02, `effects/whip-pan/`). Use a continuous 1.5 to 3 second shot. Check the caption area.
+- **Frame Dive** (Reel 03, `effects/frame-dive/`). Use a continuous 1.5 to 3 second shot. Check the caption area.
+- **Layer Split** (Reel 04, `effects/layer-split/`). Use a continuous 1.5 to 3 second shot. Check the subject edge. Replace the example text in words, preserving the order and number of fields. Check the lettering at phone size.
+- **Paper Rip** (Reel 05, `effects/paper-rip/`). Use a continuous 1.5 to 3 second shot. Check the caption area.
+- **Depth Captions** (Reel 06, `effects/depth-captions/`). Use a continuous 1.5 to 3 second shot. Check the subject edge. Replace the example text in words, preserving the order and number of fields. Check the lettering at phone size.
+- **Batch Multiply** (Reel 07, `effects/batch-multiply/`). Use a continuous 1.5 to 3 second shot. Check the caption area. Use --buyer-files with a folder of JPG, PNG or WebP stills for custom media. The first image supplies the backdrop or tutorial. Galleries use up to 24 images, or sample the shot by default. Replace the example text in words, preserving the order and number of fields. Check the lettering at phone size.
+- **Prompt to Edit** (Reel 08, `effects/prompt-to-edit/`). Use a continuous 1.5 to 3 second shot. Check the caption area. Replace the example text in words, preserving the order and number of fields. Check the lettering at phone size. The visual change is a noir grade. Keep the prompt consistent with that grade.
+- **Side by Side** (Reel 09, `effects/side-by-side/`). Use a continuous 1.5 to 3 second shot. Check the caption area. Replace the example text in words, preserving the order and number of fields. Check the lettering at phone size.
+- **Red Thread** (Reel 10, `effects/red-thread/`). Use a continuous 1.5 to 3 second shot. Check the caption area. Use --buyer-files with a folder of JPG, PNG or WebP stills for custom media. The first image supplies the backdrop or tutorial. Galleries use up to 24 images, or sample the shot by default. Replace the example text in words, preserving the order and number of fields. Check the lettering at phone size.
+- **Camera Roll** (Reel 11, `effects/camera-roll/`). Use a continuous 1.5 to 3 second shot. Check the caption area. Use --buyer-files with a folder of JPG, PNG or WebP stills for custom media. The first image supplies the backdrop or tutorial. Galleries use up to 24 images, or sample the shot by default. Replace the example text in words, preserving the order and number of fields. Check the lettering at phone size.
+- **Hook Rewrite** (Reel 12, `effects/hook-rewrite/`). Use a continuous 1.5 to 3 second shot. Check the caption area. Replace the example text in words, preserving the order and number of fields. Check the lettering at phone size.
+- **Film Rush** (Reel 13, `effects/film-rush/`). Use a continuous 1.5 to 3 second shot. Check the caption area. Use --buyer-files with a folder of JPG, PNG or WebP stills for custom media. The first image supplies the backdrop or tutorial. Galleries use up to 24 images, or sample the shot by default.
+- **Channel Surf** (Reel 14, `effects/channel-surf/`). Use a continuous 1.5 to 3 second shot. Check the caption area. Use --buyer-files with a folder of JPG, PNG or WebP stills for custom media. The first image supplies the backdrop or tutorial. Galleries use up to 24 images, or sample the shot by default.
+- **Word Mask** (Reel 15, `effects/word-mask/`). Use a continuous 1.5 to 3 second shot. Check the caption area. Replace the example text in words, preserving the order and number of fields. Check the lettering at phone size.
+- **Frame Break (Social Post)** (Reel 16, `effects/frame-break-social/`). Use a continuous 1.5 to 3 second shot. Check the subject edge. Replace the example text in words, preserving the order and number of fields. Check the lettering at phone size. Keep the post title short and check the speaker clears the header.
+- **Phone Dive** (Reel 17, `effects/phone-dive/`). Use a continuous 1.5 to 3 second shot. Check the caption area.
+- **Set Change** (Reel 18, `effects/set-change/`). Use a continuous 1.5 to 3 second shot. Check the subject edge. Use --buyer-files with a folder of JPG, PNG or WebP stills for custom media. The first image supplies the backdrop or tutorial. Galleries use up to 24 images, or sample the shot by default.
+- **Type Tunnel** (Reel 19, `effects/type-tunnel/`). Use a continuous 1.5 to 3 second shot. Check the subject edge. Replace the example text in words, preserving the order and number of fields. Check the lettering at phone size.
+- **Front Page** (Reel 20, `effects/front-page/`). Use a continuous 1.5 to 3 second shot. Check the caption area. Replace the example text in words, preserving the order and number of fields. Check the lettering at phone size.
+- **Eye Lock** (Reel 21, `effects/eye-lock/`). Use a continuous 1.5 to 3 second shot. Set the starting point in the CLIP block and inspect tracking. Set anchor to the midpoint between the eyes on frame one if the layout estimate misses. Use a near-frontal shot.
+- **Grade Slider** (Reel 22, `effects/grade-slider/`). Use a continuous 1.5 to 3 second shot. Check the caption area. Replace the example text in words, preserving the order and number of fields. Check the lettering at phone size.
+- **Whiteboard** (Reel 23, `effects/whiteboard/`). Use a continuous 1.5 to 3 second shot. Check the subject edge. Replace the example text in words, preserving the order and number of fields. Check the lettering at phone size.
+- **Liquid Lens** (Reel 24, `effects/liquid-lens/`). Use a continuous 1.5 to 3 second shot. Check the caption area.
+- **Clip Orbit** (Reel 25, `effects/clip-orbit/`). Use a continuous 1.5 to 3 second shot. Check the subject edge. Use --buyer-files with a folder of JPG, PNG or WebP stills for custom media. The first image supplies the backdrop or tutorial. Galleries use up to 24 images, or sample the shot by default.
+- **Cloud Sync** (Reel 26, `effects/cloud-sync/`). Use a continuous 1.5 to 3 second shot. Check the caption area. Use --buyer-files with a folder of JPG, PNG or WebP stills for custom media. The first image supplies the backdrop or tutorial. Galleries use up to 24 images, or sample the shot by default. Replace the example text in words, preserving the order and number of fields. Check the lettering at phone size.
+- **Prompt Pull** (Reel 27, `effects/prompt-pull/`). Use a continuous 1.5 to 3 second shot. Check the caption area. Replace the example text in words, preserving the order and number of fields. Check the lettering at phone size.
+- **Window Light** (Reel 28, `effects/window-light/`). Use a continuous 1.5 to 3 second shot. Check the caption area.
+- **Cutout Type** (Reel 29, `effects/cutout-type/`). Use a continuous 1.5 to 3 second shot. Check the subject edge. Replace the example text in words, preserving the order and number of fields. Check the lettering at phone size.
+- **Particle Build** (Reel 30, `effects/particle-build/`). Use a continuous 1.5 to 3 second shot. Check the subject edge.
+- **Tutorial Split** (Reel 31, `effects/tutorial-split/`). Use a continuous 1.5 to 3 second shot. Check the caption area. Use --buyer-files with a folder of JPG, PNG or WebP stills for custom media. The first image supplies the backdrop or tutorial. Galleries use up to 24 images, or sample the shot by default. Replace the example text in words, preserving the order and number of fields. Check the lettering at phone size. The built-in example shows a vertical export. Supply a real screen crop if the buyer demonstrates a particular product.
+- **Tracked Label** (Reel 32, `effects/tracked-label/`). Use a continuous 1.5 to 3 second shot. Set the starting point in the CLIP block and inspect tracking. Replace the example text in words, preserving the order and number of fields. Check the lettering at phone size. Set anchor to [x, y] on a visible detail in the first 1080 × 1920 frame. Avoid faces. Watch for drift or occlusion.
+- **Shortcut Keys** (Reel 33, `effects/shortcut-keys/`). Use a continuous 1.5 to 3 second shot. Check the caption area. Replace the example text in words, preserving the order and number of fields. Check the lettering at phone size. Use the correct key names and action for the platform shown.
 <!-- LIST:END -->

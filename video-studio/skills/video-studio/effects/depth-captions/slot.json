@@ -1,0 +1,20 @@
+{
+ "key": "depth-captions",
+ "pack": "depth-captions",
+ "renderer": "reel_effects",
+ "cutout": "layer",
+ "hi": "no",
+ "reel_captions": "keep",
+ "captions_note": "Review the caption band on the rendered slot.",
+ "reel_env": [],
+ "in_a_reel": [
+  "Use a continuous 1.5 to 3 second shot. Check the subject edge.",
+  "Replace the example text in words, preserving the order and number of fields. Check the lettering at phone size."
+ ],
+ "sounds": {},
+ "steps": [
+  "edit the CLIP settings in build.py",
+  "run build.py",
+  "inspect work/check.jpg and the video in renders before adding"
+ ]
+}

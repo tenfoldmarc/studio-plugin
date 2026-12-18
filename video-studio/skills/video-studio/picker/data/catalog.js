@@ -540,6 +540,270 @@ window.STUDIO_CATALOG = {
    "line": "A dark card draws your process step by step in serif type.",
    "preview": "previews/effects/serif-flow.mp4",
    "poster": "previews/posters/effects/serif-flow.jpg"
+  },
+  {
+   "n": 47,
+   "key": "video-mosaic",
+   "name": "Video Mosaic",
+   "line": "Your clip breaks into a grid of moments that rebuilds your face.",
+   "preview": "previews/effects/video-mosaic.mp4",
+   "poster": "previews/posters/effects/video-mosaic.jpg"
+  },
+  {
+   "n": 48,
+   "key": "whip-pan",
+   "name": "Whip Pan",
+   "line": "A fast horizontal camera sweep with directional blur.",
+   "preview": "previews/effects/whip-pan.mp4",
+   "poster": "previews/posters/effects/whip-pan.jpg"
+  },
+  {
+   "n": 49,
+   "key": "frame-dive",
+   "name": "Frame Dive",
+   "line": "Push through a moving picture on the wall into the live shot.",
+   "preview": "previews/effects/frame-dive.mp4",
+   "poster": "previews/posters/effects/frame-dive.jpg"
+  },
+  {
+   "n": 50,
+   "key": "layer-split",
+   "name": "Layer Split",
+   "line": "The background, lettering and speaker fan apart in perspective.",
+   "preview": "previews/effects/layer-split.mp4",
+   "poster": "previews/posters/effects/layer-split.jpg"
+  },
+  {
+   "n": 51,
+   "key": "paper-rip",
+   "name": "Paper Rip",
+   "line": "Tear a printed monochrome layer away to reveal live colour.",
+   "preview": "previews/effects/paper-rip.mp4",
+   "poster": "previews/posters/effects/paper-rip.jpg"
+  },
+  {
+   "n": 52,
+   "key": "depth-captions",
+   "name": "Depth Captions",
+   "line": "Put bold words behind the speaker and script in front.",
+   "preview": "previews/effects/depth-captions.mp4",
+   "poster": "previews/posters/effects/depth-captions.jpg"
+  },
+  {
+   "n": 53,
+   "key": "batch-multiply",
+   "name": "Batch Multiply",
+   "line": "Multiply one clip into a wall of edits around a centre card.",
+   "preview": "previews/effects/batch-multiply.mp4",
+   "poster": "previews/posters/effects/batch-multiply.jpg"
+  },
+  {
+   "n": 54,
+   "key": "prompt-to-edit",
+   "name": "Prompt to Edit",
+   "line": "Type a prompt and watch the shot turn to noir.",
+   "preview": "previews/effects/prompt-to-edit.mp4",
+   "poster": "previews/posters/effects/prompt-to-edit.jpg"
+  },
+  {
+   "n": 55,
+   "key": "side-by-side",
+   "name": "Side by Side",
+   "line": "Compare a wide shot with a tight monochrome crop.",
+   "preview": "previews/effects/side-by-side.mp4",
+   "poster": "previews/posters/effects/side-by-side.jpg"
+  },
+  {
+   "n": 56,
+   "key": "red-thread",
+   "name": "Red Thread",
+   "line": "Connect three pinned prints with a red thread.",
+   "preview": "previews/effects/red-thread.mp4",
+   "poster": "previews/posters/effects/red-thread.jpg"
+  },
+  {
+   "n": 57,
+   "key": "camera-roll",
+   "name": "Camera Roll",
+   "line": "Scroll through a contact sheet and open one clip full screen.",
+   "preview": "previews/effects/camera-roll.mp4",
+   "poster": "previews/posters/effects/camera-roll.jpg"
+  },
+  {
+   "n": 58,
+   "key": "hook-rewrite",
+   "name": "Hook Rewrite",
+   "line": "Cross out the first draft and write a stronger hook.",
+   "preview": "previews/effects/hook-rewrite.mp4",
+   "poster": "previews/posters/effects/hook-rewrite.jpg"
+  },
+  {
+   "n": 59,
+   "key": "film-rush",
+   "name": "Film Rush",
+   "line": "Race through moving strips of perforated film.",
+   "preview": "previews/effects/film-rush.mp4",
+   "poster": "previews/posters/effects/film-rush.jpg"
+  },
+  {
+   "n": 60,
+   "key": "channel-surf",
+   "name": "Channel Surf",
+   "line": "Surf between CRT screens and push into one channel.",
+   "preview": "previews/effects/channel-surf.mp4",
+   "poster": "previews/posters/effects/channel-surf.jpg"
+  },
+  {
+   "n": 61,
+   "key": "word-mask",
+   "name": "Word Mask",
+   "line": "Reveal the clip through oversized letter shapes.",
+   "preview": "previews/effects/word-mask.mp4",
+   "poster": "previews/posters/effects/word-mask.jpg"
+  },
+  {
+   "n": 62,
+   "key": "frame-break-social",
+   "name": "Frame Break (Social Post)",
+   "line": "Break out of the frame of a tilted social post.",
+   "preview": "previews/effects/frame-break-social.mp4",
+   "poster": "previews/posters/effects/frame-break-social.jpg"
+  },
+  {
+   "n": 63,
+   "key": "phone-dive",
+   "name": "Phone Dive",
+   "line": "Fly through a phone screen into the shot.",
+   "preview": "previews/effects/phone-dive.mp4",
+   "poster": "previews/posters/effects/phone-dive.jpg"
+  },
+  {
+   "n": 64,
+   "key": "set-change",
+   "name": "Set Change",
+   "line": "Replace the room with a night skyline or your own image.",
+   "preview": "previews/effects/set-change.mp4",
+   "poster": "previews/posters/effects/set-change.jpg"
+  },
+  {
+   "n": 65,
+   "key": "type-tunnel",
+   "name": "Type Tunnel",
+   "line": "Build a moving tunnel of words around the speaker.",
+   "preview": "previews/effects/type-tunnel.mp4",
+   "poster": "previews/posters/effects/type-tunnel.jpg"
+  },
+  {
+   "n": 66,
+   "key": "front-page",
+   "name": "Front Page",
+   "line": "Zoom into a newspaper front page featuring your video.",
+   "preview": "previews/effects/front-page.mp4",
+   "poster": "previews/posters/effects/front-page.jpg"
+  },
+  {
+   "n": 67,
+   "key": "eye-lock",
+   "name": "Eye Lock",
+   "line": "Lock a cinematic punch-in on the eyes with tracking marks.",
+   "preview": "previews/effects/eye-lock.mp4",
+   "poster": "previews/posters/effects/eye-lock.jpg"
+  },
+  {
+   "n": 68,
+   "key": "grade-slider",
+   "name": "Grade Slider",
+   "line": "Drag a divider across the shot to reveal the new grade.",
+   "preview": "previews/effects/grade-slider.mp4",
+   "poster": "previews/posters/effects/grade-slider.jpg"
+  },
+  {
+   "n": 69,
+   "key": "whiteboard",
+   "name": "Whiteboard",
+   "line": "Write a lesson on a whiteboard behind the speaker.",
+   "preview": "previews/effects/whiteboard.mp4",
+   "poster": "previews/posters/effects/whiteboard.jpg"
+  },
+  {
+   "n": 70,
+   "key": "liquid-lens",
+   "name": "Liquid Lens",
+   "line": "Send a refracting glass ripple through the camera.",
+   "preview": "previews/effects/liquid-lens.mp4",
+   "poster": "previews/posters/effects/liquid-lens.jpg"
+  },
+  {
+   "n": 71,
+   "key": "clip-orbit",
+   "name": "Clip Orbit",
+   "line": "Move miniature clips in front of and behind the speaker.",
+   "preview": "previews/effects/clip-orbit.mp4",
+   "poster": "previews/posters/effects/clip-orbit.jpg"
+  },
+  {
+   "n": 72,
+   "key": "cloud-sync",
+   "name": "Cloud Sync",
+   "line": "Send a stack of clips into a cloud with a completion tick.",
+   "preview": "previews/effects/cloud-sync.mp4",
+   "poster": "previews/posters/effects/cloud-sync.jpg"
+  },
+  {
+   "n": 73,
+   "key": "prompt-pull",
+   "name": "Prompt Pull",
+   "line": "Pull one sentence out of a prompt and highlight it.",
+   "preview": "previews/effects/prompt-pull.mp4",
+   "poster": "previews/posters/effects/prompt-pull.jpg"
+  },
+  {
+   "n": 74,
+   "key": "window-light",
+   "name": "Window Light",
+   "line": "Sweep warm afternoon light and window shadows across the room.",
+   "preview": "previews/effects/window-light.mp4",
+   "poster": "previews/posters/effects/window-light.jpg"
+  },
+  {
+   "n": 75,
+   "key": "cutout-type",
+   "name": "Cutout Type",
+   "line": "Reveal cut-paper lettering and outline the speaker.",
+   "preview": "previews/effects/cutout-type.mp4",
+   "poster": "previews/posters/effects/cutout-type.jpg"
+  },
+  {
+   "n": 76,
+   "key": "particle-build",
+   "name": "Particle Build",
+   "line": "Assemble the speaker from a wave of glowing particles.",
+   "preview": "previews/effects/particle-build.mp4",
+   "poster": "previews/posters/effects/particle-build.jpg"
+  },
+  {
+   "n": 77,
+   "key": "tutorial-split",
+   "name": "Tutorial Split",
+   "line": "Show a tutorial or screenshot above the speaker.",
+   "preview": "previews/effects/tutorial-split.mp4",
+   "poster": "previews/posters/effects/tutorial-split.jpg"
+  },
+  {
+   "n": 78,
+   "key": "tracked-label",
+   "name": "Tracked Label",
+   "line": "Attach a moving callout to a feature in the shot.",
+   "preview": "previews/effects/tracked-label.mp4",
+   "poster": "previews/posters/effects/tracked-label.jpg"
+  },
+  {
+   "n": 79,
+   "key": "shortcut-keys",
+   "name": "Shortcut Keys",
+   "line": "Press two animated shortcut keys to toggle a before and after.",
+   "preview": "previews/effects/shortcut-keys.mp4",
+   "poster": "previews/posters/effects/shortcut-keys.jpg"
   }
  ],
  "styles": [
