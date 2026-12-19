@@ -10,3 +10,5 @@ Reveal the clip through oversized letter shapes. This is effect 15 in the 33-eff
 
 - Use a continuous 1.5 to 3 second shot. Check the caption area.
 - Replace the example text in words, preserving the order and number of fields. Check the lettering at phone size.
+
+The TIP setting uses a broad centre opening aligned with the face. Keep a custom word short and check that its letters reveal the subject. The headline and the word are independent.

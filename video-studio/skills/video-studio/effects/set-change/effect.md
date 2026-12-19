@@ -10,3 +10,5 @@ Replace the room with a night skyline or your own image. This is effect 18 in th
 
 - Use a continuous 1.5 to 3 second shot. Check the subject edge.
 - Use --buyer-files with a folder of JPG, PNG or WebP stills for custom media. The first image supplies the backdrop or tutorial. Galleries use up to 24 images, or sample the shot by default.
+
+A procedural blue-hour panorama ships with the effect. To change locations, provide one vertical JPG or PNG. Keep hair, shoulders and arms inside the clean cutout.

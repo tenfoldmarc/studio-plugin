@@ -95,7 +95,11 @@ def glyph(text, size, limit, face):
     path = (
         Path(__file__).parent
         / "fonts"
-        / ("InstrumentSerif-400-italic.ttf" if face == "serif" else "InterTight-800-normal.ttf")
+        / {
+            "serif": "InstrumentSerif-400-italic.ttf",
+            "condensed": "BebasNeue-400-normal.ttf",
+            "pen": "Caveat-600-normal.ttf",
+        }.get(face, "InterTight-800-normal.ttf")
     )
     f = ImageFont.truetype(str(path), size)
     x, y, r, b = f.getbbox(text)
@@ -165,7 +169,17 @@ class Scene:
         self.words = config["words"]
         self.gold = tuple(reversed(config["accent_rgb"]))
         self.point = config.get("anchor")
+        if self.point and (
+            len(self.point) != 2 or not (0 <= self.point[0] < W and 0 <= self.point[1] < H)
+        ):
+            raise ValueError("anchor must be an [x, y] point inside the first 1080 by 1920 frame.")
         self.prev = None
+        self.config = config
+        self.eye = tuple(config.get("eyes") or (540, 746))
+        self.face_width = max(135, min(650, config.get("face_width") or 253))
+        self.device = None
+        self.cache = {}
+        self.slot_frame = -1
         self.media = []
         for path in sorted(Path("media").glob("*")):
             if path.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp"):
@@ -219,11 +233,55 @@ class Scene:
         self.prev = gray
         return tuple(round(x) for x in self.point)
 
+    def portrait(self, f, scale=1.4, level=744, shift=0):
+        x, y = self.eye
+        z = max(1.0, min(scale, 350 / self.face_width + 0.2))
+        dx = shift + 540 - x
+        dy = level - y
+        # Constrain a virtual camera to the recorded picture.
+        dx = min((z - 1) * x, max(-(W - x) * (z - 1), dx))
+        dy = min((z - 1) * y, max(-(H - y) * (z - 1), dy))
+        return camera(f, z, x, y, dx, dy)
+
     def render(self, f, m, t):
+        self.slot_frame += 1
         if self.key in ("tracked-label", "eye-lock"):
             self.follow(f)
-        amount = ramp(t, 0, 0.18) * ramp(t, 1, 0.82) * self.intensity
+        # Preserve the plain endpoints but avoid a long double image on camera moves.
+        ease = (
+            0.085
+            if self.key not in ("set-change", "particle-build", "window-light", "cloud-sync")
+            else 0.16
+        )
+        amount = ramp(t, 0, ease) * ramp(t, 1, 1 - ease) * self.intensity
         if not amount:
             return f
+        # Bring wide takes closer, leaving title headroom on portraits and tight shots.
+        if self.key in (
+            "depth-captions",
+            "prompt-to-edit",
+            "side-by-side",
+            "hook-rewrite",
+            "prompt-pull",
+            "set-change",
+            "type-tunnel",
+            "whiteboard",
+            "clip-orbit",
+            "cloud-sync",
+            "cutout-type",
+            "window-light",
+            "grade-slider",
+            "liquid-lens",
+            "shortcut-keys",
+            "frame-break-social",
+        ):
+            z = 1.26 + 0.12 * ramp(t, 0.07, 0.43) - 0.15 * ramp(t, 0.58, 0.99)
+            if self.key in ("whiteboard", "cutout-type"):
+                z = 1.22
+            if self.key == "frame-break-social":
+                z = 1.44
+            f = self.portrait(f, z, 780)
+            if m is not None:
+                m = self.portrait(m, z, 780)
         out = getattr(self, self.key.replace("-", "_"))(f, m, t)
         return mix(f, out, amount)

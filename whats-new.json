@@ -18,5 +18,6 @@
   "2.6.2": "Posting setup now sends you to Zernio through my referral link. Posting works exactly the same.",
   "2.7.0": "Arabic reels. Talk in Arabic (or Spanish, French, German, Portuguese, Italian or Dutch) and I edit it the same way, with the captions in what you actually said. In Arabic every caption style reads right to left, with Arabic letters that match its look. Before your next edit I'll ask once which language you speak. If it's not English, that first edit downloads the speech model once (about 2 GB).",
   "2.7.1": "Two fixes. Punch-in zooms no longer crash on clips your iPhone saved sideways. And your voice stays in sync with your lips from the first cut to the last, no more drift.",
-  "2.8.0": "Adds the 33 effects from the Reel to the Studio Picker, bringing the library to 79. Choose one by name or by Reel number. Your existing picks and styles stay in place."
+  "2.8.0": "Adds the 33 effects from the Reel to the Studio Picker, bringing the library to 79. Choose one by name or by Reel number. Your existing picks and styles stay in place.",
+  "2.8.1": "Refines all 33 Reel effects with screen tracking, improved type and depth, a blue-hour skyline, face-first particles and varied gallery layouts from a single shot."
 }

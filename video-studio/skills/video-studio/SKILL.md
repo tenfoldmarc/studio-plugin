@@ -5,7 +5,7 @@ description: "Creator Studio. Setup runs once, at the first use or when the buye
 
 # Creator Studio (video-studio)
 
-The picker contains 79 effects. For requests by number from the 33-effects video, see the Reel number mapping in `effects/INDEX.md` (01–33 map to 47–79). Follow RUN.txt for these direct-render slots. The regular setup, caption preferences and footage checks still apply.
+The picker contains 79 effects. For requests by number from the 33-effects video, see the Reel number mapping in `effects/INDEX.md` (01–33 map to 47–79). Follow RUN.txt for these direct-render slots. The regular setup, caption preferences and footage checks still apply. Read the effect guide before configuring a physical phone, wall frame or manual tracking point.
 
 Raw clips in, finished reel out, in the buyer's own editing style. They show you reels whose editing they love (links
 or files, mixing captions from one and motion from another), or describe it, or pick from the Studio's built-in

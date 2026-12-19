@@ -9,3 +9,5 @@ Push through a moving picture on the wall into the live shot. This is effect 03 
 5. Run `fx_add.py "<project>" "<slot>"` and rebuild the reel. Check the final caption placement against the effect.
 
 - Use a continuous 1.5 to 3 second shot. Check the caption area.
+
+For a wall frame set frame_center to its [x, y] centre on the first frame. Otherwise the plugin places a picture frame above the speaker. Use a steady shot with headroom.

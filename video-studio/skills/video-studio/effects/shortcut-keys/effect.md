@@ -11,3 +11,5 @@ Press two animated shortcut keys to toggle a before and after. This is effect 33
 - Use a continuous 1.5 to 3 second shot. Check the caption area.
 - Replace the example text in words, preserving the order and number of fields. Check the lettering at phone size.
 - Use the correct key names and action for the platform shown.
+
+The first key defaults to Command on macOS and Ctrl elsewhere. Edit it to match the application on screen.

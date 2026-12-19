@@ -28,12 +28,15 @@ def build(config):
     key = info["key"]
     if key != meta["key"] or n < 15:
         raise ValueError("Check slot identity and length (15 frames minimum)")
-    if key == "eye-lock" and not config.get("anchor") and info.get("project"):
+    if info.get("project"):
         layout = Path(info["project"]) / "layout.json"
         if layout.exists():
             head = json.loads(layout.read_text(encoding="utf-8")).get("head") or {}
-            if all(k in head for k in ("cx", "top", "chin")):
-                config["anchor"] = [head["cx"], 0.45 * head["top"] + 0.55 * head["chin"]]
+            if all(isinstance(head.get(k), (int, float)) for k in ("cx", "top", "chin")):
+                config.setdefault("eyes", [head["cx"], 0.45 * head["top"] + 0.55 * head["chin"]])
+                config.setdefault("face_width", head.get("width"))
+                if key == "eye-lock" and not config.get("anchor"):
+                    config["anchor"] = config["eyes"]
     fx = Effect(key, config)
     src = Path("assets/aroll.mp4")
     matte = Path("assets/subject.webm")
@@ -54,6 +57,14 @@ def build(config):
         for j, a in enumerate(frames(src, n)):
             if j in samples:
                 fx.stills.append(resize(a, 270, 480))
+    if fx.stills and not fx.media:
+        from .art import contact_prints
+
+        fx.stills = contact_prints(fx.stills, fx.gold)
+    if key == "phone-dive" and config.get("screen"):
+        from .screen import track
+
+        fx.device = track(src, n, config["screen"])
     out = Path("renders") / (slot.name + ".mp4")
     temp = out.with_suffix(".tmp.mp4")
     cmd = [

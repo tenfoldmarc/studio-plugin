@@ -6,7 +6,7 @@ This is the plugin for buyers of Creator Studio. The walkthrough videos and supp
 
 ## The 33 effects from the Reel
 
-Version 2.8.0 adds 33 effects to the 46 existing choices. Ask to open the Studio Picker, then choose Effects and scroll to Video Mosaic. The next 33 cards, from Video Mosaic through Shortcut Keys, follow the video in order. The new social post version of Frame Break has its own entry. Existing picks still work.
+Version 2.8.1 includes 33 effects to the 46 existing choices. Ask to open the Studio Picker, then choose Effects and scroll to Video Mosaic. These 33 cards, from Video Mosaic through Shortcut Keys, follow the video in order. The new social post version of Frame Break has its own entry. Existing picks still work. On a shot with a real phone, ask the Studio to track its screen. Use the floating phone option for shots without one. The results depend on the clip, the available images and the quality of the cutout.
 
 Try “Use Reel effect 05, Paper Rip, when I reveal the result” or “Use Depth Captions behind me on the first line.” You can supply your own stills for the galleries, tutorial and background. The Studio uses your footage for the edit. The silent preview clips only appear in the picker. The first use of these effects needs OpenCV. Some shots also need a subject cutout or a tracking point.
 
