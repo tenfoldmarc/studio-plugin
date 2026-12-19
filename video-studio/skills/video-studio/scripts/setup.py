@@ -623,8 +623,13 @@ def main():
     try:
         import update
         line = update.check(state)
-        if line and 'AVAILABLE' in line:
+        if line and line.startswith('STATUS update AVAILABLE'):
             say(line)
+        else:
+            import release_notice
+            welcome = release_notice.first_use(state)
+            if welcome:
+                say(welcome)
     except (ImportError, OSError, ValueError):
         pass
     # a config.json that only holds the default style (written by my_styles.py before the setup questions) is not done

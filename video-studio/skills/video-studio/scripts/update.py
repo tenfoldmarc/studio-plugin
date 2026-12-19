@@ -29,6 +29,7 @@ import urllib.request
 sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import skillenv  # noqa: E402
+import release_notice  # noqa: E402
 
 PLUGIN = 'video-studio'
 SOURCE = 'https://raw.githubusercontent.com/tenfoldmarc/studio-plugin/main/'
@@ -111,11 +112,10 @@ def check(state=None, force=False):
                 pass
     if not latest or as_tuple(latest) <= as_tuple(have):
         return f'STATUS update NONE ({have} is the newest)'
-    what = f' What is new: {note}' if note else ''
-    return (f'STATUS update AVAILABLE {have} -> {latest}.{what} Ask the buyer now, before anything else and on its own: '
-            f'"There is an update for the Studio with fixes. Want me to install it? It takes a minute." On yes, run this '
-            f'right away and then stop (no setup questions, no picker, no edit in this chat): '
-            f'PY "{skillenv.shell_path(os.path.abspath(__file__))}"')
+    try:
+        return release_notice.available(have, latest, note)
+    except ValueError:
+        return 'STATUS update SKIPPED (invalid release metadata)'
 
 
 def claude_program():
@@ -156,7 +156,7 @@ def update():
             'the install steps in their portal get them the version that does.')
         return 0
     try:
-        latest, _ = newest()
+        latest, note = newest()
     except (urllib.error.URLError, OSError, ValueError):
         say('STATUS update SKIPPED (could not reach the update source: try again when online)')
         return 0
@@ -178,6 +178,8 @@ def update():
         return 2
     say(f'STATUS update DONE {have} -> {got[0]}. Tell the buyer: "Updated. Start a new chat and you are on the new '
         'version. Your picks and your style are untouched." Then stop: do nothing else in this chat.')
+    if note and got[0] == latest:
+        say('What changed. ' + note)
     return 0
 
 

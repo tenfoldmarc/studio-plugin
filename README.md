@@ -4,6 +4,12 @@ You film your clips. Claude edits the reel.
 
 This is the plugin for buyers of Creator Studio. The walkthrough videos and support are in your portal: https://portal.tenfoldmarketing.com
 
+## Creator Studio 2.8.2
+
+When a new version is available, the Studio explains what changed and asks before installing. It checks once a day when you use it. To update immediately, say “Update my video studio plugin.” Start a new chat after the update. Your saved styles and picks stay in place.
+
+[See the update and try three previews in your portal](https://portal.tenfoldmarketing.com/portal/#/updates).
+
 ## The 33 effects from the Reel
 
 Version 2.8.1 includes 33 effects to the 46 existing choices. Ask to open the Studio Picker, then choose Effects and scroll to Video Mosaic. These 33 cards, from Video Mosaic through Shortcut Keys, follow the video in order. The new social post version of Frame Break has its own entry. Existing picks still work. On a shot with a real phone, ask the Studio to track its screen. Use the floating phone option for shots without one. The results depend on the clip, the available images and the quality of the cutout.

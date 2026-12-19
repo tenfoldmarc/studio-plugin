@@ -29,7 +29,8 @@ Order of precedence, highest first:
 
 1. The Studio's own setup check first, exactly as `SK/SKILL.md` "Step 0" says (Mac/Linux `sh "SK/scripts/start.sh"`,
    Windows the `setup.py` / `start.ps1` order there). It gives `PY` (in `ST/.platform.json`) and handles updates:
-   `STATUS update AVAILABLE` is asked about first, on its own, as that file says.
+   For `STATUS update AVAILABLE`, share the version and what changed, then offer the update as that file says.
+   For `STATUS release NEW`, share the installed version and summary once, then continue the carousel.
    - A buyer who never set up the video side: this check still works; it sets up Python, ffmpeg and Node.
      The video setup questions are NOT asked for carousels.
 2. `PY "CS/scripts/carousel.py" check`. Read, do not announce:
